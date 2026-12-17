@@ -28,7 +28,7 @@ works and their source codes are publicly available:
 
 - **LDRepFM (IEEE TIM, 2023)** – "LDRepFM: A Real-Time End-to-End Visible and Infrared Image Fusion Model Based on Layer Decomposition and Re-Parameterization"
 
-  📄 [Paper and Code](https://github.com/luming1314/LDRepFM)
+  📄 [Paper](https://doi.org/10.1109/TIM.2023.3280496) | 💻 [Code](https://github.com/luming1314/LDRepFM)
 
 ---
 
