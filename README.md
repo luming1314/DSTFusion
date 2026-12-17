@@ -8,31 +8,7 @@
 
 ## 🔍 About This Work
 
-We propose a decoupled spatiotemporal framework for 
-Infrared-Visible Video Fusion (IVVF), addressing the mutual 
-interference between spatial fusion and temporal modeling, 
-cross-dataset variations, and computational efficiency.
-
-The proposed framework consists of three key components:
-
-- **DSFN (Decoupled Spatiotemporal Fusion Network):** 
-  Separates spatial fusion from temporal modeling to reduce 
-  their mutual interference, preserving spatial details 
-  while improving temporal consistency.
-
-- **ZI-SMoEA (Zero-Initialized Soft Mixture-of-Experts Adapter):** 
-  Learns dataset-specific routing weights to adapt to new 
-  datasets without fine-tuning the entire network.
-
-- **MM-LUTNet (Multi-Mode Lookup Table Network):** 
-  Distills the spatiotemporal fusion knowledge of DSFN 
-  into learnable lookup tables and supports multiple 
-  inference modes to balance fusion quality and efficiency.
-
-Extensive experiments on VTMOT, M3SVD, and HDO demonstrate 
-the advantages of our framework in spatial detail preservation, 
-temporal consistency, multiple object tracking, and 
-computational efficiency.
+We propose a decoupled spatiotemporal framework for Infrared-Visible Video Fusion (IVVF). By separating spatial fusion from temporal modeling, the proposed framework reduces their mutual interference while addressing cross-dataset adaptation and computational efficiency. Extensive experiments demonstrate its advantages in spatial detail preservation, temporal consistency, multiple object tracking, and real-time inference.
 
 ---
 
